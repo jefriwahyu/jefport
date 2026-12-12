@@ -41,13 +41,13 @@ export const content = {
     about: {
       cmdDesc: "Latar belakang dan fokus saya.",
       para1:
-        "Full-Stack Developer lulusan D3 Teknik Informatika yang fokus membangun aplikasi web yang andal dan aman. Berpengalaman mengembangkan sistem e-voting untuk 3.458 pemilih, aplikasi berbasis AI, infrastruktur server Linux yang di-hardening, serta pengujian SQA pada sistem dana pensiun skala enterprise.",
+        "Full-Stack Developer lulusan D3 Teknik Informatika yang fokus membangun aplikasi web yang andal dan aman. Berpengalaman mengembangkan sistem e-voting untuk 3.458 pemilih, aplikasi berbasis AI, infrastruktur server Linux yang di-hardening, serta pengujian SQA pada sistem dana pensiun skala enterprise. Terbuka untuk peluang freelance dan full-time di bidang pengembangan perangkat lunak.",
       minatLabel: "Fokus:",
       minatList: "Full-Stack Development, Cybersecurity",
       highlights: [
         "REST API & desain database",
         "Back-end: ASP.NET Core, Laravel, Go & Express",
-        "Front-end: React, Vue.js 3 & Tailwind CSS",
+        "Front-end: React, Vue.js 3 & Flutter",
         "Integrasi AI: LLM API, YOLOv8 & microservice",
         "Hardening Linux: Proxmox VE, Debian/Rocky, Suricata IDS, WireGuard",
         "SQA: 214 dari 1.500+ test case, 60 defect dilaporkan",
@@ -83,7 +83,7 @@ export const content = {
       ],
     },
     skills: {
-      cmdDesc: "Tech stack yang saya pakai sehari-hari.",
+      cmdDesc: "Tech stack yang saya pakai.",
     },
     projects: {
       cmdDesc: "Proyek yang saya bangun, dari sistem e-voting hingga infrastruktur server.",
@@ -227,8 +227,6 @@ export const content = {
       period: "2023 - 2026",
       degree: "D3 Teknik Informatika (Lulus Agustus 2026)",
       gpaLabel: "IPK",
-      focus:
-        "Lulusan berpredikat pujian dengan fokus mendalam pada arsitektur back-end aman, rekayasa sistem terdistribusi, dan kecerdasan buatan terapan. Aktif merancang dan mendeploy aplikasi web full-stack, pipeline computer vision, serta laboratorium virtualisasi server secara mandiri sepanjang masa studi.",
       certs: [
         { title: "Google Cybersecurity Professional Certificate", date: "Nov 2025" },
         { title: "Google AI Essentials", date: "Okt 2025" },
@@ -262,13 +260,13 @@ export const content = {
     about: {
       cmdDesc: "Background and core focus.",
       para1:
-        "Full-Stack Developer with a D3 in Informatics Engineering, focused on building reliable and secure web applications. Experienced in developing an e-voting system for 3,458 voters, AI-powered apps, hardened Linux server infrastructure, and enterprise SQA testing for a pension fund system.",
+        "Full-Stack Developer with a D3 in Informatics Engineering, focused on building reliable and secure web applications. Experienced in developing an e-voting system for 3,458 voters, AI-powered applications, hardened Linux server infrastructure, and enterprise SQA testing for a pension fund system. Open to freelance and full-time opportunities in software development.",
       minatLabel: "Focus:",
       minatList: "Full-Stack Development, Cybersecurity",
       highlights: [
         "REST APIs & database design",
         "Back-end: ASP.NET Core, Laravel, Go & Express",
-        "Front-end: React, Vue.js 3 & Tailwind CSS",
+        "Front-end: React, Vue.js 3 & Flutter",
         "AI Integration: LLM API, YOLOv8 & microservices",
         "Linux hardening: Proxmox VE, Debian/Rocky, Suricata IDS, WireGuard",
         "SQA: 214 of 1,500+ test cases, 60 defects reported",
@@ -304,7 +302,7 @@ export const content = {
       ],
     },
     skills: {
-      cmdDesc: "The tech stack I use daily.",
+      cmdDesc: "The tech stack I use.",
     },
     projects: {
       cmdDesc: "Projects I have built, from e-voting systems to server infrastructure.",
@@ -448,8 +446,6 @@ export const content = {
       period: "2023 - 2026",
       degree: "Associate Degree in Informatics Engineering (Graduated August 2026)",
       gpaLabel: "GPA",
-      focus:
-        "Graduated with honors, focusing on secure back-end architecture, distributed systems engineering, and applied computer vision. Actively architected and deployed full-stack web applications, AI pipelines, and virtualized server environments alongside academic coursework.",
       certs: [
         { title: "Google Cybersecurity Professional Certificate", date: "Nov 2025" },
         { title: "Google AI Essentials", date: "Oct 2025" },
