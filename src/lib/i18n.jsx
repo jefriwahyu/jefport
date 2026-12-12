@@ -41,7 +41,7 @@ export const content = {
     about: {
       cmdDesc: "Latar belakang dan fokus saya.",
       para1:
-        "Full-Stack Developer lulusan D3 Teknik Informatika (IPK 3.86) yang fokus membangun aplikasi web yang andal dan aman. Berpengalaman mengembangkan sistem e-voting untuk 3.458 pemilih, aplikasi berbasis AI, infrastruktur server Linux yang di-hardening, serta pengujian SQA pada sistem dana pensiun skala enterprise.",
+        "Full-Stack Developer lulusan D3 Teknik Informatika yang fokus membangun aplikasi web yang andal dan aman. Berpengalaman mengembangkan sistem e-voting untuk 3.458 pemilih, aplikasi berbasis AI, infrastruktur server Linux yang di-hardening, serta pengujian SQA pada sistem dana pensiun skala enterprise.",
       minatLabel: "Fokus:",
       minatList: "Full-Stack Development, Cybersecurity",
       highlights: [
@@ -262,7 +262,7 @@ export const content = {
     about: {
       cmdDesc: "Background and core focus.",
       para1:
-        "Full-Stack Developer with a D3 in Informatics Engineering (GPA 3.86), focused on building reliable and secure web applications. Experienced in developing an e-voting system for 3,458 voters, AI-powered apps, hardened Linux server infrastructure, and enterprise SQA testing for a pension fund system.",
+        "Full-Stack Developer with a D3 in Informatics Engineering, focused on building reliable and secure web applications. Experienced in developing an e-voting system for 3,458 voters, AI-powered apps, hardened Linux server infrastructure, and enterprise SQA testing for a pension fund system.",
       minatLabel: "Focus:",
       minatList: "Full-Stack Development, Cybersecurity",
       highlights: [
