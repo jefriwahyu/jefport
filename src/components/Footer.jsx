@@ -6,7 +6,7 @@ export const Footer = () => {
         <p>
           <span className="text-primary">jefri@jefport</span>:~$ ./build --done
         </p>
-        <p>© {year} Jefri Wahyudiana Putra :: MIT-style open code</p>
+        <p>© {year} Jefri Wahyudiana Putra</p>
       </div>
     </footer>
   );
