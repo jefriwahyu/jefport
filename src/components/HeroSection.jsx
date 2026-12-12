@@ -7,7 +7,7 @@ import { HudPanel } from "./HudPanel";
 const HeroWire = lazy(() => import("./Hero3D"));
 
 const CV_DRIVE_URL =
-  "https://drive.google.com/file/d/1QJJKhLBbvNirYzQPSSXbkpWbSd1zDSfE/view?usp=drive_link";
+  "https://drive.google.com/file/d/1PRs19-DMljObnUOri-s_t0cX4ECNbdhx/view?usp=drive_link";
 
 const roles = [
   "Full-Stack Developer",
