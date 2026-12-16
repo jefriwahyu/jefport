@@ -70,16 +70,21 @@ export const HeroSection = () => {
       id="hero"
       className="relative min-h-screen flex items-center px-4 pt-24 pb-16 overflow-hidden"
     >
-      {/* Static grid backdrop */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute inset-0 bg-terminal-grid" />
-      </div>
-
-      {/* Low-poly wireframe, desktop only, lazy-loaded */}
-      {show3D && (
-        <Suspense fallback={null}>
+      {/* Interactive signal grid (desktop), static grid fallback (mobile / reduced motion) */}
+      {show3D ? (
+        <Suspense
+          fallback={
+            <div className="absolute inset-0 pointer-events-none">
+              <div className="absolute inset-0 bg-terminal-grid" />
+            </div>
+          }
+        >
           <HeroWire />
         </Suspense>
+      ) : (
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute inset-0 bg-terminal-grid" />
+        </div>
       )}
 
       {/* Scanlines — hero only */}
