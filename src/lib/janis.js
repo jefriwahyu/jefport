@@ -41,8 +41,8 @@ const RULES = [
     intent: "proflowapp",
     keys: ["proflowapp", "proflow", "procurement", "pengadaan", "asp.net", "asp net", "dotnet"],
     reply:
-      "ProFlowApp: Sistem e-procurement enterprise dengan RBAC multi-tier, approval workflow otomatis, dan modul pelaporan SSRS. Tech stack: ASP.NET Core, microservice Flask, SQL Server, dan SSRS.",
-    en: "ProFlowApp: Enterprise e-procurement system featuring multi-tier RBAC, automated approval workflows, and SSRS reporting. Tech stack: ASP.NET Core, Flask microservice, SQL Server, and SSRS.",
+      "ProFlowApp: Sistem e-procurement enterprise dengan RBAC multi-tier, approval workflow otomatis, dan modul pelaporan SSRS. Tech stack: ASP.NET Core, microservice FastAPI, SQL Server, dan SSRS.",
+    en: "ProFlowApp: Enterprise e-procurement system featuring multi-tier RBAC, automated approval workflows, and SSRS reporting. Tech stack: ASP.NET Core, FastAPI microservice, SQL Server, and SSRS.",
   },
   {
     intent: "infra",

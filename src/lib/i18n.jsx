@@ -123,16 +123,16 @@ export const content = {
         },
         {
           description:
-            "Sistem e-procurement ASP.NET Core MVC dengan approval berlapis, laporan SSRS, dan microservice Flask untuk klasifikasi urgensi (akurasi 95%).",
+            "Sistem e-procurement ASP.NET Core MVC dengan approval berlapis, laporan SSRS, dan microservice FastAPI untuk klasifikasi urgensi (akurasi 95%).",
           badge: "Academic",
           role: "Full-Stack Developer",
           year: "Mar 2026 – Agu 2026",
           overview:
-            "Sistem e-procurement berbasis web yang dibangun sebagai proyek Tugas Akhir untuk mensimulasikan alur pengadaan barang skala perusahaan secara terstruktur dan transparan. Dikembangkan menggunakan ASP.NET Core MVC, Entity Framework Core, dan SQL Server sebagai sistem utama, serta terintegrasi dengan microservice Python (Flask) untuk klasifikasi prioritas pengajuan dan SSRS untuk pelaporan otomatis.",
+            "Sistem e-procurement berbasis web yang dibangun sebagai proyek Tugas Akhir untuk mensimulasikan alur pengadaan barang skala perusahaan secara terstruktur dan transparan. Dikembangkan menggunakan ASP.NET Core MVC, Entity Framework Core, dan SQL Server sebagai sistem utama, serta terintegrasi dengan microservice Python (FastAPI) untuk klasifikasi prioritas pengajuan dan SSRS untuk pelaporan otomatis.",
           features: [
             "Alur persetujuan (approval) berlapis mulai dari pengajuan Karyawan, verifikasi Checker, hingga persetujuan Manager",
             "Pembuatan dokumen Purchase Order (PO) secara otomatis segera setelah pengajuan disetujui",
-            "Microservice Flask untuk klasifikasi tingkat urgensi pengajuan (akurasi 95%) lengkap dengan mekanisme fallback",
+            "Microservice FastAPI untuk klasifikasi tingkat urgensi pengajuan (akurasi 95%) lengkap dengan mekanisme fallback",
             "Generasi laporan pengadaan dalam format PDF dan Excel menggunakan SQL Server Reporting Services (SSRS)",
             "Dashboard pemantauan aktivitas dan riwayat persetujuan khusus untuk Manager",
           ],
@@ -342,16 +342,16 @@ export const content = {
         },
         {
           description:
-            "ASP.NET Core MVC e-procurement system featuring multi-level approvals, SSRS reporting, and a Flask microservice for urgency classification (95% accuracy).",
+            "ASP.NET Core MVC e-procurement system featuring multi-level approvals, SSRS reporting, and a FastAPI microservice for urgency classification (95% accuracy).",
           badge: "Academic",
           role: "Full-Stack Developer",
           year: "Mar 2026 – Aug 2026",
           overview:
-            "A web-based e-procurement system built as a final academic project to simulate structured and transparent enterprise procurement workflows. Developed with ASP.NET Core MVC, Entity Framework Core, and SQL Server as the core system, integrated with a Python (Flask) microservice for request urgency classification and SSRS for automated reporting.",
+            "A web-based e-procurement system built as a final academic project to simulate structured and transparent enterprise procurement workflows. Developed with ASP.NET Core MVC, Entity Framework Core, and SQL Server as the core system, integrated with a Python (FastAPI) microservice for request urgency classification and SSRS for automated reporting.",
           features: [
             "Multi-level approval workflow from Employee submission and Checker verification to Manager approval",
             "Automated Purchase Order (PO) generation immediately upon request approval",
-            "Flask microservice for request urgency classification (95% accuracy) complete with a fallback mechanism",
+            "FastAPI microservice for request urgency classification (95% accuracy) complete with a fallback mechanism",
             "Procurement report generation in PDF and Excel formats via SQL Server Reporting Services (SSRS)",
             "Dedicated activity monitoring and approval history dashboard for Managers",
           ],
